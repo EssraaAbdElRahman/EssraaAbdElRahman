@@ -29,6 +29,8 @@ Throughout my professional journey, I have contributed to developing, maintainin
 - Inventory & Warehouse Management Systems
 - Retail & Sales Management Systems
 
+**Note:** The first period of my career was spent on private, proprietary projects, so that source code is not publicly available. The repositories on this profile reflect my recent work and learning in ASP.NET Core.
+
 **Key Contributions:**
 - Developed and maintained business applications from requirements analysis to implementation and deployment.
 - Designed database structures and developed complex business logic.
